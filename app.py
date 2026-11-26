@@ -12,7 +12,7 @@ st.set_page_config(page_title="Is Your Dealership Ready for Electric?", page_ico
 BLUE, NAVY, PALE, ACC = "#174A7E", "#142C3B", "#DCEAF7", "#2675B9"
 INK, GREY, LIGHT = "#454B54", "#9AA3AD", "#E9EDF1"
 TECH = {"hev": ("HEV", NAVY), "phev": ("PHEV", ACC), "bev": ("BEV", "#8FBCE6")}
-DATA = Path(__file__).parent / "data"
+DATA = Path(__file__).parent
 FIX = {"Coahuila de Zaragoza": "Coahuila", "Michoacán de Ocampo": "Michoacán",
        "Veracruz de Ignacio de la Llave": "Veracruz"}
 
